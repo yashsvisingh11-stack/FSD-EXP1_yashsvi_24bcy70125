@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Settings - Admin Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="sidebar">
+            <ul class="sidebar-menu">
+                <li class="menu-item active-menu">
+                    <a href="index.html">
+                        <img src="images/dashboard.png" alt="Dashboard">
+                        <h3>Dashboard</h3>
+                    </a>
+                </li>
+                <li class="menu-item">
+                    <a href="articles.html">
+                        <img src="images/articles.png" alt="Articles">
+                        <h3>Articles</h3>
+                    </a>
+                </li>
+                <li class="menu-item">
+                    <a href="settings.html">
+                        <img src="images/settings.png" alt="Settings">
+                        <h3>Settings</h3>
+                    </a>
+                </li>
+            </ul>
+        </div>
+
+        <div class="main">
+            <header>
+                <img src="images/menu-icon.png" id="menuicn" alt="menu-icon">
+                <input type="text" placeholder="Search" >
+                <img src="images/search-icon.png" alt="search-icon">
+                <button id="themeToggle" class="theme-toggle-btn" aria-label="Toggle Dark/Light Mode">☀️</button>
+                <img src="images/notification.png" alt="notification">
+                <img src="images/dp.png" alt="dp">
+            </header>
+
+            <!-- SETTINGS CONTENT -->
+            <div class="settings-container">
+                <h1>Settings</h1>
+
+                <!-- THEME MODE SECTION -->
+                <div class="settings-section">
+                    <h2>Theme Preferences</h2>
+                    <div class="settings-group">
+                        <label>Theme Mode:</label>
+                        <div class="theme-options">
+                            <input type="radio" id="lightMode" name="themeMode" value="light" checked>
+                            <label for="lightMode">☀️ Light Mode</label>
+
+                            <input type="radio" id="darkMode" name="themeMode" value="dark">
+                            <label for="darkMode">🌙 Dark Mode</label>
+
+                            <input type="radio" id="autoMode" name="themeMode" value="auto">
+                            <label for="autoMode">⚙️ Auto (System Preference)</label>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- COLOR SCHEME SECTION -->
+                <div class="settings-section">
+                    <h2>Accent Color</h2>
+                    <div class="color-options">
+                        <button class="color-option turquoise" data-color="turquoise">
+                            <span class="color-dot"></span> Turquoise
+                        </button>
+                        <button class="color-option blue" data-color="blue">
+                            <span class="color-dot"></span> Blue
+                        </button>
+                        <button class="color-option navy" data-color="navy">
+                            <span class="color-dot"></span> Navy
+                        </button>
+                        <button class="color-option purple" data-color="purple">
+                            <span class="color-dot"></span> Purple
+                        </button>
+                    </div>
+                </div>
+
+                <!-- SAVE BUTTON -->
+                <button id="saveSettings" class="btn btn-primary">Save Settings</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="theme.js"></script>
+</body>
+</html>
